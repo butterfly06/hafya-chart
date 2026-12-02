@@ -2,8 +2,18 @@ apiVersion: v1
 entries:
   hafya:
   - apiVersion: v2
+    appVersion: "13"
+    created: "2026-12-02T18:00:04.320924781Z"
+    description: Helm chart pour l'application Hafya (backend, frontend, postgres)
+    digest: 6e9566d1e4dc57d41752f226dbc76ae6d43ea91c9b83e1c8db71fa9b03b80ab4
+    name: hafya
+    type: application
+    urls:
+    - https://butterfly06.github.io/hafya-chart/hafya-0.1.13.tgz
+    version: 0.1.13
+  - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-09-17T14:10:21.852894613+02:00"
+    created: "2026-12-02T18:00:04.303776817Z"
     description: Helm chart pour l'application Hafya (backend, frontend, postgres)
     digest: 00f843dc42b61f8a0ed13c8cc907c797207a203f917b78b379d26f0ba7c6ec09
     name: hafya
@@ -11,4 +21,4 @@ entries:
     urls:
     - https://butterfly06.github.io/hafya-chart/hafya-0.1.0.tgz
     version: 0.1.0
-generated: "2026-09-17T14:10:21.825507427+02:00"
+generated: "2026-12-02T18:00:04.295900023Z"
