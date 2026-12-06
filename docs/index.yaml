@@ -2,8 +2,18 @@ apiVersion: v1
 entries:
   hafya:
   - apiVersion: v2
+    appVersion: "16"
+    created: "2026-12-06T21:20:43.35996058Z"
+    description: Helm chart pour l'application Hafya (backend, frontend, postgres)
+    digest: 691aa89847ef1caf8592db0aab1ca99877d6879286b8ca82073114f071d85cb8
+    name: hafya
+    type: application
+    urls:
+    - https://butterfly06.github.io/hafya-chart/hafya-0.1.16.tgz
+    version: 0.1.16
+  - apiVersion: v2
     appVersion: "15"
-    created: "2026-12-03T17:14:05.583579229Z"
+    created: "2026-12-06T21:20:43.358922572Z"
     description: Helm chart pour l'application Hafya (backend, frontend, postgres)
     digest: 498fe78a93cc22b44aff69e711dadb6c1fbc05ef947731efabaa554dcf21320b
     name: hafya
@@ -13,7 +23,7 @@ entries:
     version: 0.1.15
   - apiVersion: v2
     appVersion: "14"
-    created: "2026-12-03T17:14:05.58309985Z"
+    created: "2026-12-06T21:20:43.290210959Z"
     description: Helm chart pour l'application Hafya (backend, frontend, postgres)
     digest: 86116d247770dc35d576d6e35b278788c2a3a05d9e4781bcd3254bfa9fef264b
     name: hafya
@@ -23,7 +33,7 @@ entries:
     version: 0.1.14
   - apiVersion: v2
     appVersion: "13"
-    created: "2026-12-03T17:14:05.581932801Z"
+    created: "2026-12-06T21:20:43.267610317Z"
     description: Helm chart pour l'application Hafya (backend, frontend, postgres)
     digest: 6e9566d1e4dc57d41752f226dbc76ae6d43ea91c9b83e1c8db71fa9b03b80ab4
     name: hafya
@@ -33,7 +43,7 @@ entries:
     version: 0.1.13
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-03T17:14:05.569056775Z"
+    created: "2026-12-06T21:20:43.116499587Z"
     description: Helm chart pour l'application Hafya (backend, frontend, postgres)
     digest: 00f843dc42b61f8a0ed13c8cc907c797207a203f917b78b379d26f0ba7c6ec09
     name: hafya
@@ -41,4 +51,4 @@ entries:
     urls:
     - https://butterfly06.github.io/hafya-chart/hafya-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-03T17:14:05.561392836Z"
+generated: "2026-12-06T21:20:43.069406132Z"
