@@ -22,3 +22,6 @@ spec:
           imagePullPolicy: {{ .Values.frontend.image.pullPolicy }}
           ports:
             - containerPort: {{ .Values.frontend.port }}
+          env:
+            - name: API_TARGET
+              value: http://backend:5002
