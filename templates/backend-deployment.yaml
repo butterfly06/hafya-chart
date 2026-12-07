@@ -47,3 +47,19 @@ spec:
                 secretKeyRef:
                   name: postgres-secret
                   key: POSTGRES_DB
+
+            - name: OPENAI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: backend-env
+                  key: OPENAI_API_KEY
+            - name: DB_JWT_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: backend-env
+                  key: DB_JWT_SECRET
+            - name: API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: backend-env
+                  key: API_KEY
